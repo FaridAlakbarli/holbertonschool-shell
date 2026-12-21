@@ -1,1 +1,1 @@
-Write a script that prints the absolute path name of the current working directory for Holberton
+Holberton School Shell and Basics
